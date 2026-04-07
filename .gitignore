@@ -1,0 +1,38 @@
+# Data directories (not tracked)
+data/
+TrainData/
+processed_data/
+experiments_logs/
+past/
+log/
+
+# Compressed archives
+*.zip
+
+# NumPy / PyTorch data files
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter notebooks outputs
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
